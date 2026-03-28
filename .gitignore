@@ -1,0 +1,16 @@
+.vs/
+**/.vs
+.vscode/
+packages/
+**/bin
+**/obj
+**/logs
+**/Output
+**/*.db
+**/.idea
+**/BenchmarkDotNet.Artifacts
+**/node_modules/
+**/*.user
+**/out
+.claude
+**/appsettings.Local.json

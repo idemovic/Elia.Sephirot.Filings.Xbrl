@@ -1,0 +1,20 @@
+{
+  "data": {
+    "type": "entity",
+    "attributes": {
+      "name": "UAB \"EPSO-G\"",
+      "identifier": "6488569V3J6X16IIEJ40"
+    },
+    "relationships": {
+      "filings": {
+        "links": {
+          "related": "/api/entities/6488569V3J6X16IIEJ40/filings"
+        }
+      }
+    },
+    "id": "6574",
+    "links": {
+      "self": "/api/entities/6488569V3J6X16IIEJ40"
+    }
+  }
+}
